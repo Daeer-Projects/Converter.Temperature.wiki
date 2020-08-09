@@ -18,4 +18,16 @@ For now, I am planning to be the only contributor, but when I have the library r
 
 # Current Status
 
-I'm working on the unit tests and how the library will behave if the edge cases of the types are reached.
+This library works as is.  I still think it can be improved on.
+
+# Road Map
+
+1. Investigate a way to split up the main `Temperature` class.  This is a hot spot.
+  1. Can we separate the conversions into their own internal classes?
+  2. Can we have a specific Celsius class?
+2. Add other conversions.
+  1. Rankin
+  2. Rømer
+  3. Newton
+  4. Delisle
+  5. Réaumur
