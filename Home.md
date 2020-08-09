@@ -23,8 +23,8 @@ This library works as is.  I still think it can be improved on.
 # Road Map
 
 1. Investigate a way to split up the main `Temperature` class.  This is a hot spot.
-Can we separate the conversions into their own internal classes?
-Can we have a specific Celsius class?
+    1. Can we separate the conversions into their own internal classes?
+    1. Can we have a specific Celsius class?
 1. Add other conversions.
 Rankin
 Rømer
