@@ -26,8 +26,8 @@ This library works as is.  I still think it can be improved on.
     1. Can we separate the conversions into their own internal classes?
     1. Can we have a specific Celsius class?
 1. Add other conversions.
-Rankin
-Rømer
-Newton
-Delisle
-Réaumur
+    1. Rankin
+    1. Rømer
+    1. Newton
+    1. Delisle
+    1. Réaumur
