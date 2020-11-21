@@ -47,7 +47,7 @@ This library works as is.  I still think it can be improved on.
     1. Can we separate the conversions into their own internal classes? - Done
     1. Can we have a specific Celsius class? - Done
 1. Add other conversions.
-    1. Rankin
+    1. Rankine
     1. Rømer
     1. Newton
     1. Delisle
