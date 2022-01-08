@@ -12,6 +12,34 @@ If your value, times it by 1.01 doesn't hit the infinity, then this library will
 
 The library will throw the System.ArgumentOutOfRangeException exception if the value can not be converted.
 
+### Methods
+
+As of version 2.0.0, there are two ways of consuming the library to convert your temperature.
+
+#### Existing (implicit)
+
+This method is what the library currently uses.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.FromCelsius().ToRankine();
+```
+
+This is a performant way to convert temperatures.
+
+#### Genric
+
+This is how to the same conversion, but using generics instead.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.From<Celsius>().To<Rankine>();
+```
+
+This version is not quite as performant but is still very fast.  I have produced a benchmark page with the results BenchmarkDotNet produced for me.
+
+I would recommend not mixing the variants because the style would look poor and inconsistent.
+
 ### int extensions
 
 For each of the different temperature types, you can convert to something else.
