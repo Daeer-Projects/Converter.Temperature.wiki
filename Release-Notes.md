@@ -1,8 +1,12 @@
+2.0.1.# -
+
+-> Fixed issue 9: Correct `float` fractional limitation.
+
 2.0.0.2 -
 
--> Fixed issue 10: Setup benchmark
+-> Fixed issue 10: Setup benchmark.
 
--> Added generic version of methods
+-> Added generic version of methods.
 
 1.1.0.3 -
 
