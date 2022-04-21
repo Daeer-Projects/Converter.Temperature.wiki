@@ -1,3 +1,10 @@
+## **NOTE**
+
+Dotnet Core 3.1 support will be dropped in version 3.
+
+## **END NOTE**
+
+
 2.0.1.# -
 
 -> Fixed issue 9: Correct `float` fractional limitation.
