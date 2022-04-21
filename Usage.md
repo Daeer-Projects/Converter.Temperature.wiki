@@ -40,6 +40,32 @@ This version is not quite as performant but is still very fast.  I have produced
 
 I would recommend not mixing the variants because the style would look poor and inconsistent.
 
+#### Fractional Count
+
+From version 2.0.1 you will be able to pass a value that will limit the digits after the decimal point.  Only used for `float`, `double` and `string` types.
+
+``` csharp
+    double input = 100d;
+    double result = input.FromRankine().ToCelsius();
+```
+
+`result` will be "-217.59444444444446d"
+
+To round the value to three decimal places, you would use:
+
+``` csharp
+    double input = 100d;
+    double result = input.FromRankine().ToCelsius(3);
+```
+
+`result` will be "-217.594d"
+
+If you supplied "1" to the above conversion, the result will be:
+
+"-217.6d"
+
+Notice that the ".59" has been rounded up to ".6".
+
 ### int extensions
 
 For each of the different temperature types, you can convert to something else.
