@@ -2,6 +2,8 @@
 
 -> Fixed issue 9: Correct `float` fractional limitation.
 
+-> Fixed issue 22: Added icon for NuGet package.
+
 2.0.0.2 -
 
 -> Fixed issue 10: Setup benchmark.
