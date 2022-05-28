@@ -51,6 +51,18 @@ To improve the conversions of other value types, I would need to create specific
 
 However, I can't do much with the `string` type, as that will require parsing to a `double`.  If I tried parsing to `int` first, then `float`, I would be wasting time doing the "try" rather than just getting on with the conversion.
 
+### Post improvement
+
+The improvements were made in splitting out the conversions for each type. Apart from `string`, which remains a convert to `double`.
+
+#### Benchie Results
+
+* The `double` results are about the same, as expected.
+* The `float` results are dramatically better. The `byte` allocation is down to 24B, the same as the double conversion.
+* The `int` conversions have improved for some of the methods, but not all. More work is required on this conversion.
+* The new `long` conversion is comparable to the `double` and `float` conversions. I need to identify why the `int` conversions didn't fair so well.
+* The `string` conversion is about the same, as expected.
+
 ## Computer Information
 
 * BenchmarkDotNet = v0.13.1
