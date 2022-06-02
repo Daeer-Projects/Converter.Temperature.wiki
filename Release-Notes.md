@@ -4,6 +4,19 @@ Dotnet Core 3.1 support will be dropped in version 3.
 
 ## **END NOTE**
 
+2.0.2.## -
+
+-> Fixed issue 33: Improve `int` performance.
+
+-> Fixed issue 25: Add `long` conversions.
+
+-> Fixed issue 25: Split `long` conversions.
+
+-> Fixed issue 17: Split `int` conversions.
+
+-> Fixed issue 18: Split `float` conversions.
+
+-> Issue 32: Run benchmarks to show performance improvements.
 
 2.0.1.14 -
 
