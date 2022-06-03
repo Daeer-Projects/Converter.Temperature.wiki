@@ -4,7 +4,7 @@ Dotnet Core 3.1 support will be dropped in version 3.
 
 ## **END NOTE**
 
-2.0.3.7 -
+2.0.3.9 -
 
 -> Issue 35: Improve package generation.
 
