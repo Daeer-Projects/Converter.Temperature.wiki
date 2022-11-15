@@ -1,8 +1,8 @@
-## **NOTE**
+3.0.0 -
 
-Dotnet Core 3.1 support will be dropped in version 3.
+-> Issue 39: Add dotnet 7 support.
 
-## **END NOTE**
+-> Remove dotnet core 3.1 and dotnet 5 versions.
 
 2.1.1 -
 
