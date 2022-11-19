@@ -8,5 +8,5 @@
     1. Delisle
     1. Réaumur
 1. Improve performance based on benchmark results.
-    1. Improve speed by creating a specific conversion for each type
+    1. Improve speed by creating a specific conversion for each type - Done
     1. Improve performance by limiting the memory allocation by using `span<T>`
