@@ -1,3 +1,13 @@
+3.0.# -
+
+-> Issue 47: Correct build status badge link.
+
+-> Issue 45: Update package release notes section.
+
+-> Issue 34: Use Nerdbank GitVersioning.
+
+-> Update CI build to use `yaml` pipeline.
+
 3.0.0 -
 
 -> Issue 39: Add dotnet 7 support.
