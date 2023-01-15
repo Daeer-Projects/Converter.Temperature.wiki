@@ -98,19 +98,19 @@ The benchmark tests are there to see how the performance of the library has impr
 
 I asked ChatGPT to give me all of the calculations for each scale.  This is what it gave me.
 
-> To convert from Celsius to Fahrenheit: °F = (9/5) * °C + 32
-> To convert from Fahrenheit to Celsius: °C = (5/9) * (°F - 32)
-> To convert from Celsius to Kelvin: K = °C + 273.15
-> To convert from Kelvin to Celsius: °C = K - 273.15
-> To convert from Fahrenheit to Rankine: °R = °F + 459.67
-> To convert from Rankine to Fahrenheit: °F = °R - 459.67
-> To convert from Celsius to Delisle: °De = (100 - °C) * 3/2
-> To convert from Delisle to Celsius: °C = 100 - (2/3) * °De
-> To convert from Celsius to Newton: °N = °C * 33/100
-> To convert from Newton to Celsius: °C = °N * 100/33
-> To convert from Celsius to Réaumur: °Re = °C * 4/5
-> To convert from Réaumur to Celsius: °C = °Re * 5/4
-> To convert from Celsius to Rømer: °Rø = (°C * 21/40) + 7.5
+> To convert from Celsius to Fahrenheit: °F = (9/5) * °C + 32  
+> To convert from Fahrenheit to Celsius: °C = (5/9) * (°F - 32)  
+> To convert from Celsius to Kelvin: K = °C + 273.15  
+> To convert from Kelvin to Celsius: °C = K - 273.15  
+> To convert from Fahrenheit to Rankine: °R = °F + 459.67  
+> To convert from Rankine to Fahrenheit: °F = °R - 459.67  
+> To convert from Celsius to Delisle: °De = (100 - °C) * 3/2  
+> To convert from Delisle to Celsius: °C = 100 - (2/3) * °De  
+> To convert from Celsius to Newton: °N = °C * 33/100  
+> To convert from Newton to Celsius: °C = °N * 100/33  
+> To convert from Celsius to Réaumur: °Re = °C * 4/5  
+> To convert from Réaumur to Celsius: °C = °Re * 5/4  
+> To convert from Celsius to Rømer: °Rø = (°C * 21/40) + 7.5  
 > To convert from Rømer to Celsius: °C = (°Rø - 7.5) * 40/21
 
 I'm not 100% sure about these calculations, so will need to check with other sources first to confirm them.  I can some of them are correct as they are the calculations I am already using.
