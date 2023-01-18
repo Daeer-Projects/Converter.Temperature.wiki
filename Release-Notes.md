@@ -1,5 +1,9 @@
 3.0.# -
 
+-> Issue 56: Update ReadMe and contribution guide.
+
+-> Issue 49: Use later C# features.
+
 -> Issue 47: Correct build status badge link.
 
 -> Issue 45: Update package release notes section.
