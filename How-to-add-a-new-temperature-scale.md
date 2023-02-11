@@ -113,4 +113,4 @@ I asked ChatGPT to give me all of the calculations for each scale.  This is what
 > To convert from Celsius to Rømer: °Rø = (°C * 21/40) + 7.5  
 > To convert from Rømer to Celsius: °C = (°Rø - 7.5) * 40/21
 
-I'm not 100% sure about these calculations, so will need to check with other sources first to confirm them.  I can some of them are correct as they are the calculations I am already using.
+I'm not 100% sure about these calculations, so will need to check with other sources first to confirm them.  I know some of them are correct as they are the calculations I am already using.
