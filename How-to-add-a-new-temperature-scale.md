@@ -121,3 +121,45 @@ I asked ChatGPT to give me all of the calculations for each scale.  This is what
 > To convert from Rømer to Celsius: °C = (°Rø - 7.5) * 40/21
 
 I'm not 100% sure about these calculations, so will need to check with other sources first to confirm them.  I know some of them are correct as they are the calculations I am already using.
+
+## Solution Structure
+
+The solution directory contains the miscellaneous files used for editing the projects and for the ADO build as shown below.
+
+![image](https://github.com/Daeer-Projects/Converter.Temperature/assets/18017147/1e4d7e93-fb5e-4f00-bad5-0dac14224ad3)
+
+### Solution
+
+The solution contains four projects split between two folders.
+
+![image](https://github.com/Daeer-Projects/Converter.Temperature/assets/18017147/4c9ae2b0-f190-4f9d-a774-dbaf8140abf3)
+
+#### Converter.Temperature
+
+This is the main project that consumers of the library will use.
+
+![image](https://github.com/Daeer-Projects/Converter.Temperature/assets/18017147/09997068-7e44-47d8-9291-8f0f9ae6f214)
+
+The two files at the bottom, `PackageReadMe.md` and `Temp-icon.png` are for the NuGet package. These files are used when the package is built in ADO.
+
+#### Tests
+
+There are three test projects.
+
+* Converter.Benchmark.Tests
+* Converter.Temperature.Integration.Tests
+* Converter.Temperature.Tests
+
+![image](https://github.com/Daeer-Projects/Converter.Temperature/assets/18017147/ae672f89-9ef2-4e79-84b4-ae292a1fd100)
+
+##### Benchmarks
+
+The benchmark tests are there to show how the library has improved over time. In this wiki, there are details about how the performance has improved over time and the changes in .NET.
+
+##### Integration Tests
+
+These tests are for end-to-end testing. We start off with an input, select the `From` scale and then the `To` scale. The results should be what is expected based on manual calculations. I took the calculations from different sources on the internet. Doing the manual calculation shows me that the calculation done by the library matches what I expected.
+
+##### Unit Tests
+
+These are the simple, specific tests for the extensions. Checking that what I have selected as the `From` is correct. And what I have selected as the `To` is also correct.
