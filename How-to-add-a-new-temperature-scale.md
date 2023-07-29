@@ -6,7 +6,7 @@ To that end, I am writing this so it will be easier for me the next time as I st
 
 ## Scales to Add
 
-* Rømer
+* Rømer - in progress
 * Newton
 * Delisle
 * Réaumur
@@ -14,16 +14,22 @@ To that end, I am writing this so it will be easier for me the next time as I st
 ## Steps
 
 1. Get the equations for the different conversions.
-2. Add the scale to a new `Types` folder.
-3. Add a class for the scale conversions.
-4. Add an additional conversion to the existing scales.
-5. Add the `from` extensions for the different types.
-6. Add the `to` extensions for the different types.
-7. Add the `from` extension tests for the different types.
-8. Add the `to` extension tests for the different types.
-9. Add integration tests for the conversion scales for each of the different types.
-10. Update the ReadMe.
-11. Update the wiki.
+2. Add the scale to a new `TemperatureTypes` folder.
+3. Add a new folder to the `Types` directory.
+4. Add the new temperature types based on the base `type`.
+5. Add a new folder to the `Converters` folder.
+6. A classes for the types of conversions.
+7. Add an additional conversion to the existing scales.
+8. Add the `from` extensions for the different types.
+9. Add the `to` extensions for the different types.  
+  a. Add a new folder to the `To` directory.  
+  b. Add all of the `To` extensions in different classes in the folder.  
+  c. Add the generic clauses.  
+10. Add the `from` extension tests for the different types.
+11. Add the `to` extension tests for the different types.
+12. Add integration tests for the conversion scales for each of the different types.
+13. Update the ReadMe.
+14. Update the wiki.
 
 Take note of the style of the code I have written.
 
@@ -36,6 +42,7 @@ Use your favourite search engine to find the equations.
 * NewScale to Fahrenheit
 * NewScale to Kelvin
 * NewScale to Gas
+* NewScale to Rankine
 
 This list will get bigger as the other scales are added to the library.
 
