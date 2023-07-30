@@ -1,4 +1,4 @@
-3.0.# -
+3.1.# -
 
 -> Issue 15: Add Rømer temperature type.
 
