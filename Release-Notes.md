@@ -7,6 +7,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp; _**Will require the temperature type adding.**_  
 &nbsp;&nbsp;&nbsp;&nbsp; _**E.g.: for Celsius, it would need to be like this: `using Extensions.To.Celsius;` rather than `using Extensions.To;`.**_  
 
+-> Issue 63: Add solution based code style settings.
+
 -> Issue 56: Update ReadMe and contribution guide.
 
 -> Issue 49: Use later C# features.
