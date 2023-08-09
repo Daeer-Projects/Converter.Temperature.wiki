@@ -2,6 +2,8 @@
 
 -> Issue 15: Add Rømer temperature type.
 
+-> Issue 66: Add base test classes to aid in adding new temperature scales easier.
+
 -> Issue 60: Split up the `To()` extension classes.  
 &nbsp;&nbsp;&nbsp;&nbsp; _**The `using` statements will need updating when updating to this version of the library.**_  
 &nbsp;&nbsp;&nbsp;&nbsp; _**Will require the temperature type adding.**_  
