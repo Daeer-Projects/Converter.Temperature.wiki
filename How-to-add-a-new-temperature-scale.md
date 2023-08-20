@@ -16,20 +16,20 @@ To that end, I am writing this so it will be easier for me the next time as I st
 1. Get the equations for the different conversions.
 2. Add the scale to a new `TemperatureTypes` folder.
 3. Add a new folder to the `Types` directory.
-4. Add the new temperature types based on the base `type`.
-5. Add a new folder to the `Converters` folder.
-6. A classes for the types of conversions.
-7. Add an additional conversion to the existing scales.
-8. Add the `from` extensions for the different types.
-9. Add the `to` extensions for the different types.  
-  a. Add a new folder to the `To` directory.  
-  b. Add all of the `To` extensions in different classes in the folder.  
-  c. Add the generic clauses.  
-10. Add the `from` extension tests for the different types.
-11. Add the `to` extension tests for the different types.
-12. Add integration tests for the conversion scales for each of the different types.
-13. Update the ReadMe.
-14. Update the wiki.
+   1. Populate the folder with classes.
+4. Add a new folder to the `Converters` directory.
+5. Add classes for the types of conversions.
+6. Add an additional conversion to the existing scales.
+7. Add the `from` extensions for the different types.
+8. Add the `to` extensions for the different types.  
+   1. Add a new folder to the `To` directory.  
+   2. Add all of the `To` extensions in different classes in the folder.  
+   3. Add the generic clauses.  
+9. Add the `from` extension tests for the different types.
+10. Add the `to` extension tests for the different types.
+11. Add integration tests for the conversion scales for each of the different types.
+12. Update the ReadMe.
+13. Update the wiki.
 
 Take note of the style of the code I have written.
 
@@ -46,23 +46,151 @@ Use your favourite search engine to find the equations.
 
 This list will get bigger as the other scales are added to the library.
 
-### Add NewScale Types
+### Add New Scale Type
 
-There is a `Types` folder for each of the scales.  These are to identify the scale and type that the user can access.  They need to be `public` because the generic conversion needs to use these types.
+There is a `TermperatureTypes` folder for each of the scales.  The class created in this folder is an `abstract` class using the `TemperatureBase`.
 
-### Add a new Class for the NewScale
+The Rankine class looks like this:
 
-The class will need to be `internal` as I don't want the user to access these directly.  The extension methods are the only way the user can use the conversions.
+```csharp
+namespace Converter.Temperature.TemperatureTypes;
+
+using BaseTypes;
+
+public abstract class Rankine : TemperatureBase { }
+```
+
+The new class will look very similar.  This class is used to identify the "from" temperature type and the "to" temperature type.
+
+### Add a new folder to the Types directory
+
+For the new temperature scale you are creating, you will need to create a directory for it.  The directory will contain all of your classes that take in the temperature and add the value to a class that the extension methods can use.
+
+* RankinDouble
+* RankineFloat
+* RankineInt
+* RankineLong
+* RankineString
+
+#### Populate the folder with classes
+
+You will need to create a class for each of the supported types as shown above.
+
+* `double`
+* `float`
+* `int`
+* `long`
+* `string`
+
+Here is the Rankine Double class.
+
+```csharp
+namespace Converter.Temperature.Types.Rankine;
+
+using BaseTypes;
+
+public sealed class RankineDouble : DoubleBase
+{
+    public RankineDouble(
+        double temp)
+    {
+        Temperature = temp;
+    }
+
+    public override double Temperature { get; }
+}
+```
+
+### Add a new folder to the Converters directory
+
+The folder will be named for the temperature scale.
+
+Currently, there are five types:
+
+* Celsius
+* Fahrenheit
+* Gas
+* Kelvin
+* Rankine
+
+### Add classes for the types of conversions
+
+The class will need to be `internal` and `static` as I don't want the user to access these directly.  The extension methods are the only way the user can use the conversions.
 
 The conversions in this class are done using the `double` type.  This is the largest value type we can use.  The other types get converted to the `double` type.
 
-### Add the NewScale Equation to Existing Scales
+You will need to add conversion methods from your new scale to all of the other types.
 
-The existing scales will need a way to convert to the new scale.  This must not be missed as all of the scales must be converted to each other.  It wouldn't be a very good library if they didn't.
+E.g.:
+
+* `RankineToRankine()`
+* `RankineToCelsius()`
+* `RankineToFahrenheit()`
+* etc
+
+These classes hold the actual conversion methods for your temperature scale.
+
+### Add an additional conversion to the existing scales
+
+The existing scales will need a way to convert to the new scale.  This must not be missed as all of the scales must be converted to each other.  It wouldn't be a very good library if they didn't.  Go through the other directories in the `Converters` folder and add a method to each of them, so that those scales can convert to the new scale being added.
 
 ### Add `From` Extension Methods
 
-For the different types of conversion, you will need to add the extension method to define what type is being converted.  There is nothing special about these extensions except they identify what the temperature is being converted from.
+For the different types of conversion, you will need to add the extension method to define what type is being converted.  There is nothing special about these extensions except they identify what the temperature is being converted from.  As they are part of the interface for the library, they must be `public`.  As the library is a collection of extension methods, the class and methods must be made `static`.
+
+There are extension classes for the types that we are using for conversion.
+
+* `FromDoubleExtensions`
+* `FromFloatExtensions`
+* `FromIntExtensions`
+* `FromLongExtensions`
+* `FromStringExtensions`
+
+You will not need to add a new class here.  You will only have to add a new method, like the following example for the Rankine temperature scale.
+
+```csharp
+    /// <summary>
+    ///     Sets the conversion to be from Rankine.
+    /// </summary>
+    /// <param name="input"> The value that is to be converted. </param>
+    /// <returns>
+    ///     The Rankine Double class for the 'To' extension to use.
+    /// </returns>
+    public static RankineDouble FromRankine(
+        this double input)
+    {
+        return new RankineDouble(input);
+    }
+```
+
+You will also need to add a new temperature scale to the generic method.  For the example, I am adding a new temperature scale of "Banana".
+
+```csharp
+    /// <summary>
+    ///     Sets the conversion to be from the TInput type.
+    /// </summary>
+    /// <typeparam name="TInput"> The temperature type to be converted from. </typeparam>
+    /// <param name="input"> The value that is to be converted. </param>
+    /// <exception cref="ArgumentException"> The TInput type is not a valid type for this method. </exception>
+    /// <returns>
+    ///     The DoubleBase specific class for the 'To' extension to use.
+    /// </returns>
+    public static DoubleBase From<TInput>(
+        this double input)
+        where TInput : TemperatureBase
+    {
+        return typeof(TInput).Name switch
+        {
+            nameof(Celsius) => new CelsiusDouble(input),
+            nameof(Fahrenheit) => new FahrenheitDouble(input),
+            nameof(Kelvin) => new KelvinDouble(input),
+            nameof(Gas) => new GasDouble(input),
+            nameof(Rankine) => new RankineDouble(input),
+            nameof({new scale called Banana}) => new BananaDouble(input),
+            _ => throw new ArgumentException($"Invalid type: {typeof(TInput).Name}")
+        };
+    }
+```
 
 ### Add `To` Extension Methods
 
