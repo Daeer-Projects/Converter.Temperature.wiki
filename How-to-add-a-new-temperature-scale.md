@@ -44,7 +44,9 @@ Use your favourite search engine to find the equations.
 * NewScale to Gas
 * NewScale to Rankine
 
-This list will get bigger as the other scales are added to the library.
+This list will get bigger as the other scales are added to the library.  I have added a page to the wiki with all of the conversions.  However, a good fact check to confirm the formulas I have will not be rejected.
+
+[Conversion Formulas](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversion-Formula)
 
 ### Add New Scale Type
 
@@ -186,7 +188,9 @@ You will also need to add a new temperature scale to the generic method.  For th
             nameof(Kelvin) => new KelvinDouble(input),
             nameof(Gas) => new GasDouble(input),
             nameof(Rankine) => new RankineDouble(input),
+            // New temperature scale start.
             nameof({new scale called Banana}) => new BananaDouble(input),
+            // End of new temperature scale.
             _ => throw new ArgumentException($"Invalid type: {typeof(TInput).Name}")
         };
     }
@@ -196,9 +200,51 @@ You will also need to add a new temperature scale to the generic method.  For th
 
 For the different types of conversion, you will need to add the extension method to access the `internal` conversion class.  For the small types, you will need to check the value returned is not too big for the type.  The value returned in this case will not be expected.  The types wrap around, so if you go over the largest value, it will wrap to the negative value.  So, be careful.
 
+#### Add new folder
+
+The `To` directory contains folders for the different temperature scales.  You will need to add a new folder for the scale you are adding.
+
+#### Add the extension classes
+
+The new temperature folder will require the extension classes added.  All of the temperature scales contain the same classes.
+
+* `ToDoubleExtensions`
+* `ToFloatExtensions`
+* `ToIntExtensions`
+* `ToLongExtensions`
+
+These classes will contain the public interface that calls the internal converters.  These extension classes will take in a `type` created from the `To()` extensions.
+
+#### Add the Temperature Scale to the generic `To` extensions
+
+In the `To` directory, outside of the temperature scale folders, there are the generic extension classes.  You will have to add your temperature scale to the switch expression.
+
+The following code sample shows the Rankine generic checks.  You will need to create the same five branches for your new scale.  Otherwise, execution will hit the default and throw an exception.
+
+```csharp
+    nameof(Rankine) when input is CelsiusDouble castInput => ToExtensionHelpers.Rounder(
+        CelsiusDoubleConversions.CelsiusToRankine(castInput.Temperature),
+        fractionalCount),
+    nameof(Rankine) when input is FahrenheitDouble castInput => ToExtensionHelpers.Rounder(
+        FahrenheitDoubleConversions.FahrenheitToRankine(castInput.Temperature),
+        fractionalCount),
+    nameof(Rankine) when input is KelvinDouble castInput => ToExtensionHelpers.Rounder(
+        KelvinDoubleConversions.KelvinToRankine(castInput.Temperature),
+        fractionalCount),
+    nameof(Rankine) when input is GasDouble castInput => ToExtensionHelpers.Rounder(
+        GasDoubleConversion.GasToRankine(castInput.Temperature),
+        fractionalCount),
+    nameof(Rankine) when input is RankineDouble castInput => ToExtensionHelpers.Rounder(
+        RankineDoubleConversions.RankineToRankine(castInput.Temperature),
+        fractionalCount),
+    _ => throw new ArgumentException($"Invalid type: {typeof(TInput).Name}")
+```
+
+Once again, you will need to add the branches to all of the generic classes.
+
 ### Add the `From` Extension Test Methods
 
-These are simple unit tests to assert the scale being converted from is what is expected.
+These are simple unit tests to assert the scale being converted from is what is expected.  There's a lot to do when adding the tests.
 
 ### Add the `To` Extension Test Methods
 

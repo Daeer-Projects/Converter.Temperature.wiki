@@ -1,4 +1,4 @@
-I'm writing these in here to specifically state what temperatures (Celsius) can be converted into what Gas mark.  This is based on the UK Gas mark.  If it is different in your area, then please raise an issue with expected values.
+I'm writing these here to specifically state what temperatures (Celsius) can be converted into what Gas mark.  This is based on the UK Gas mark.  If it is different in your area, then please raise an issue with the expected values.
 
 | Celsius | Gas |
 |---------|-----|
