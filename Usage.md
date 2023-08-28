@@ -36,7 +36,7 @@ This is how to the same conversion, but using generics instead.
     var convertedTemp = tempToConvert.From<Celsius>().To<Rankine>();
 ```
 
-This version is not quite as performant but is still very fast.  I have produced a benchmark page with the results BenchmarkDotNet produced for me.
+This version is not quite as performant but is still very fast.  I have produced a [benchmark](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison) page with the results BenchmarkDotNet produced for me.
 
 I would recommend not mixing the variants because the style would look poor and inconsistent.
 
