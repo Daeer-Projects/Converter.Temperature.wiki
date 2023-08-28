@@ -2,7 +2,7 @@
 
 -> Issue 15: Add Rømer temperature type.
 
--> Issue 73: Two test folders in the solution.
+-> Issue 73: Two test folders in the solution.  
 &nbsp;&nbsp;&nbsp;&nbsp; (Non-functional change)
 
 -> Issue 66: Add base test classes to aid in adding new temperature scales easier.
