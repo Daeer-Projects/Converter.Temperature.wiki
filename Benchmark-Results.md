@@ -1301,3 +1301,58 @@ Intel Core i7-7700K CPU 4.20GHz (Kaby Lake), 1 CPU, 8 logical and 4 physical cor
 | ConvertFromRankineToRankine              |  2.439 ns | 0.0765 ns | 0.0881 ns | 0.0057 |      24 B |
 | ConvertFromRankineToRankineGeneric       | 23.130 ns | 0.0862 ns | 0.0720 ns | 0.0057 |      24 B |
 
+### Float Benchies
+
+| Method                                   | Mean      | Error     | StdDev    | Gen0   | Allocated |
+|----------------------------------------- |----------:|----------:|----------:|-------:|----------:|
+| ConvertFromCelsiusToCelsius              |  2.867 ns | 0.0773 ns | 0.0827 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToCelsiusGeneric       | 20.031 ns | 0.1019 ns | 0.0903 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToFahrenheit           |  4.130 ns | 0.0094 ns | 0.0078 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToFahrenheitGeneric    | 20.670 ns | 0.1856 ns | 0.1645 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToGas                  |  4.571 ns | 0.1090 ns | 0.0966 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToGasGeneric           | 21.534 ns | 0.1233 ns | 0.1030 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToKelvin               |  3.611 ns | 0.0165 ns | 0.0147 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToKelvinGeneric        | 20.120 ns | 0.1846 ns | 0.1727 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToRankine              |  5.199 ns | 0.1328 ns | 0.1242 ns | 0.0057 |      24 B |
+| ConvertFromCelsiusToRankineGeneric       | 20.975 ns | 0.2908 ns | 0.2428 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToCelsius           |  3.817 ns | 0.0387 ns | 0.0362 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToCelsiusGeneric    | 21.448 ns | 0.4445 ns | 0.6084 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToFahrenheit        |  2.508 ns | 0.0793 ns | 0.0914 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToFahrenheitGeneric | 20.813 ns | 0.1197 ns | 0.1062 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToGas               |  6.648 ns | 0.1582 ns | 0.1822 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToGasGeneric        | 23.704 ns | 0.0691 ns | 0.0577 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToKelvin            |  5.953 ns | 0.0270 ns | 0.0226 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToKelvinGeneric     | 22.454 ns | 0.4393 ns | 0.5059 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToRankine           |  2.371 ns | 0.0120 ns | 0.0107 ns | 0.0057 |      24 B |
+| ConvertFromFahrenheitToRankineGeneric    | 21.506 ns | 0.0754 ns | 0.0668 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToCelsius               |  2.416 ns | 0.0626 ns | 0.0523 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToCelsiusGeneric        | 21.938 ns | 0.2077 ns | 0.1943 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToFahrenheit            |  4.168 ns | 0.0652 ns | 0.0578 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToFahrenheitGeneric     | 21.607 ns | 0.2507 ns | 0.2094 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToGas                   |  4.539 ns | 0.0559 ns | 0.0523 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToGasGeneric            | 25.209 ns | 0.1216 ns | 0.0949 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToKelvin                |  2.403 ns | 0.0308 ns | 0.0273 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToKelvinGeneric         | 22.065 ns | 0.1950 ns | 0.1824 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToRankine               |  2.422 ns | 0.0522 ns | 0.0463 ns | 0.0057 |      24 B |
+| ConvertFromKelvinToRankineGeneric        | 21.654 ns | 0.4455 ns | 0.4575 ns | 0.0057 |      24 B |
+| ConvertFromGasToCelsius                  |  4.630 ns | 0.0418 ns | 0.0370 ns | 0.0057 |      24 B |
+| ConvertFromGasToCelsiusGeneric           | 24.272 ns | 0.2115 ns | 0.1875 ns | 0.0057 |      24 B |
+| ConvertFromGasToFahrenheit               |  7.096 ns | 0.0828 ns | 0.0734 ns | 0.0057 |      24 B |
+| ConvertFromGasToFahrenheitGeneric        | 23.860 ns | 0.1933 ns | 0.1714 ns | 0.0057 |      24 B |
+| ConvertFromGasToGas                      |  3.709 ns | 0.0162 ns | 0.0135 ns | 0.0057 |      24 B |
+| ConvertFromGasToGasGeneric               | 22.652 ns | 0.1968 ns | 0.1840 ns | 0.0057 |      24 B |
+| ConvertFromGasToKelvin                   |  6.089 ns | 0.1053 ns | 0.0933 ns | 0.0057 |      24 B |
+| ConvertFromGasToKelvinGeneric            | 24.718 ns | 0.0731 ns | 0.0610 ns | 0.0057 |      24 B |
+| ConvertFromGasToRankine                  |  7.670 ns | 0.0884 ns | 0.0738 ns | 0.0057 |      24 B |
+| ConvertFromGasToRankineGeneric           | 25.395 ns | 0.2885 ns | 0.2557 ns | 0.0057 |      24 B |
+| ConvertFromRankineToCelsius              |  3.780 ns | 0.0891 ns | 0.0833 ns | 0.0057 |      24 B |
+| ConvertFromRankineToCelsiusGeneric       | 23.367 ns | 0.1885 ns | 0.1671 ns | 0.0057 |      24 B |
+| ConvertFromRankineToFahrenheit           |  2.378 ns | 0.0299 ns | 0.0280 ns | 0.0057 |      24 B |
+| ConvertFromRankineToFahrenheitGeneric    | 21.859 ns | 0.0683 ns | 0.0533 ns | 0.0057 |      24 B |
+| ConvertFromRankineToGas                  |  6.620 ns | 0.1150 ns | 0.1412 ns | 0.0057 |      24 B |
+| ConvertFromRankineToGasGeneric           | 25.783 ns | 0.1053 ns | 0.0879 ns | 0.0057 |      24 B |
+| ConvertFromRankineToKelvin               |  2.405 ns | 0.0140 ns | 0.0124 ns | 0.0057 |      24 B |
+| ConvertFromRankineToKelvinGeneric        | 23.015 ns | 0.0638 ns | 0.0566 ns | 0.0057 |      24 B |
+| ConvertFromRankineToRankine              |  2.304 ns | 0.0393 ns | 0.0348 ns | 0.0057 |      24 B |
+| ConvertFromRankineToRankineGeneric       | 22.061 ns | 0.1350 ns | 0.1127 ns | 0.0057 |      24 B |
+
