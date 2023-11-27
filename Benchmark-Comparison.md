@@ -60,7 +60,7 @@
 
 ## Float Benchmark
 
-|                                   Method |.NET 6       |      Mean | Allocated |.NET 7       |      Mean | Allocated |.NET 78      |      Mean | Allocated |
+|                                   Method |.NET 6       |      Mean | Allocated |.NET 7       |      Mean | Allocated |.NET 8       |      Mean | Allocated |
 |----------------------------------------- |-------------|----------:|----------:|-------------|----------:|----------:|-------------|----------:|----------:|
 |              ConvertFromCelsiusToCelsius |             |  5.759 ns |      24 B |             |  4.476 ns |      24 B |             |  2.867 ns |      24 B |
 |       ConvertFromCelsiusToCelsiusGeneric |             | 23.958 ns |      24 B |             | 15.358 ns |      24 B |             | 20.031 ns |      24 B |
