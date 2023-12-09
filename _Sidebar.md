@@ -5,6 +5,7 @@
 
 [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
 > For the results of the benchmarks contained in the repo.
+
 * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
 * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
 
@@ -21,6 +22,7 @@
 
 [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
 > The real information required to use the library/repo
+
 * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
 * [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
 * [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
