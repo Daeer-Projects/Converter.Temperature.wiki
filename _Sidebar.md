@@ -1,9 +1,9 @@
 # Converter.Temperature
 
-* [Home](home)
+* [Home][home]
 * [Benchmarks]
-  * [Benchmark Comparison](comparison)
-  * [Benchmark Results](results)
+  * [Benchmark Comparison][comparison]
+  * [Benchmark Results][results]
 
 
 [home]: https://github.com/Daeer-Projects/Converter.Temperature/wiki
