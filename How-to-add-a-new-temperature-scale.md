@@ -87,6 +87,7 @@ Use your favourite search engine to find the equations.
 This list will get bigger as the other scales are added to the library.  I have added a page to the wiki with all of the conversions.  However, a good fact check to confirm the formulas I have will not be rejected.
 
 [Conversion Formulas](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversion-Formula)
+
 </details>
 
 <details>
@@ -107,6 +108,7 @@ public abstract class Rankine : TemperatureBase { }
 ```
 
 The new class will look very similar.  This class is used to identify the "from" temperature type and the "to" temperature type.
+
 </details>
 
 <details>
@@ -150,6 +152,7 @@ public sealed class RankineDouble : DoubleBase
     public override double Temperature { get; }
 }
 ```
+
 </details>
 
 <details>
@@ -166,6 +169,7 @@ Currently, there are five types:
 - Gas
 - Kelvin
 - Rankine
+
 </details>
 
 <details>
@@ -187,6 +191,7 @@ E.g.:
 - etc
 
 These classes hold the actual conversion methods for your temperature scale.
+
 </details>
 
 <details>
@@ -195,6 +200,7 @@ These classes hold the actual conversion methods for your temperature scale.
 ### Add an additional conversion to the existing scales
 
 The existing scales will need a way to convert to the new scale.  This must not be missed as all of the scales must be converted to each other.  It wouldn't be a very good library if they didn't.  Go through the other directories in the `Converters` folder and add a method to each of them, so that those scales can convert to the new scale being added.
+
 </details>
 
 <details>
