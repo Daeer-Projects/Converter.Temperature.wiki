@@ -1,16 +1,25 @@
 # Converter.Temperature
 
-* [Home](https://github.com/Daeer-Projects/Converter.Temperature/wiki)
-* [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
-  * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
-  * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
-* [Conversions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversions)
-  * [Conversion Formula](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversion-Formula)
-  * [Gas Units](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Gas-Conversion-units)
-* [Release Notes](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Release-Notes)
-* [Links](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Links)
-* [Road Map](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Road-Map)
-* [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
-  * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
-  * [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
-  * [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
+[Home](https://github.com/Daeer-Projects/Converter.Temperature/wiki)
+
+[Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
+
+* [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
+* [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
+
+[Conversions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversions)
+
+* [Conversion Formula](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversion-Formula)
+* [Gas Units](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Gas-Conversion-units)
+
+[Release Notes](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Release-Notes)
+
+[Links](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Links)
+
+[Road Map](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Road-Map)
+
+[Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
+
+* [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
+* [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
+* [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
