@@ -1,6 +1,8 @@
+# Welcome
+
 Welcome to the Converter.Temperature wiki!
 
-# Details
+## Details
 
 For more details about the library and how to use it, see the README associated with the solution.
 
