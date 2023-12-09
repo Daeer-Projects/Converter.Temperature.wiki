@@ -1,7 +1,7 @@
 # Converter.Temperature
 
 [Home](https://github.com/Daeer-Projects/Converter.Temperature/wiki)
-> For details on why and how.
+> For details on why I created this repo and library.
 
 > [!IMPORTANT]
 > [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
