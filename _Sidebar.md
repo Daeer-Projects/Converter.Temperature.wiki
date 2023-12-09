@@ -3,13 +3,14 @@
 [Home](https://github.com/Daeer-Projects/Converter.Temperature/wiki)
 > For details on why and how.
 
-> [!NOTE]
-> [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
+> [!IMPORTANT]
+> [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
 >
-> For the results of the benchmarks contained in the repo.
+> The real information required to use the library/repo
 >
-> * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
-> * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
+> * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
+> * [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
+> * [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
 
 [Conversions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Conversions)
 
@@ -22,13 +23,12 @@
 
 [Road Map](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Road-Map)
 
-> [!IMPORTANT]
-> [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
+> [!NOTE]
+> [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
 >
-> The real information required to use the library/repo
+> For the results of the benchmarks contained in the repo.
 >
-> * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
-> * [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
-> * [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
+> * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
+> * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
 
 ![Icon for the Converter.Temperature repo](Temp-icon.png)
