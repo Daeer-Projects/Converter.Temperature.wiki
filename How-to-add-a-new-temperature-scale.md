@@ -2,41 +2,7 @@
 
 <details open>
 <summary>The table of contents</summary>
-<!-- TOC -->
-## Table of Contents
-
-- [Add a new scale](#add-a-new-scale)
-  - [Table of Contents](#table-of-contents)
-  - [Purpose](#purpose)
-  - [Scales to Add](#scales-to-add)
-  - [Steps](#steps)
-    - [Equations](#equations)
-    - [Add New Scale Type](#add-new-scale-type)
-    - [Add a new folder to the Types directory](#add-a-new-folder-to-the-types-directory)
-      - [Populate the folder with classes](#populate-the-folder-with-classes)
-    - [Add a new folder to the Converters directory](#add-a-new-folder-to-the-converters-directory)
-    - [Add classes for the types of conversions](#add-classes-for-the-types-of-conversions)
-    - [Add an additional conversion to the existing scales](#add-an-additional-conversion-to-the-existing-scales)
-    - [Add `From` Extension Methods](#add-from-extension-methods)
-    - [Add `To` Extension Methods](#add-to-extension-methods)
-      - [Add new folder](#add-new-folder)
-      - [Add the extension classes](#add-the-extension-classes)
-      - [Add the Temperature Scale to the generic `To` extensions](#add-the-temperature-scale-to-the-generic-to-extensions)
-    - [Add the `From` Extension Test Methods](#add-the-from-extension-test-methods)
-    - [Add the `To` Extension Test Methods](#add-the-to-extension-test-methods)
-    - [Add the Integration Tests](#add-the-integration-tests)
-    - [Update the ReadMe](#update-the-readme)
-    - [Update the Wiki](#update-the-wiki)
-  - [Benchmark Tests](#benchmark-tests)
-  - [Solution Structure](#solution-structure)
-    - [Solution](#solution)
-      - [Converter.Temperature](#convertertemperature)
-      - [Tests](#tests)
-        - [Benchmarks](#benchmarks)
-        - [Integration Tests](#integration-tests)
-        - [Unit Tests](#unit-tests)
-
-<!-- /TOC -->
+<!-- TOC -->autoauto- [Add a new scale](#add-a-new-scale)auto    - [Table of Contents](#table-of-contents)auto    - [Purpose](#purpose)auto    - [Scales to Add](#scales-to-add)auto    - [Steps](#steps)auto        - [Equations](#equations)auto        - [Add New Scale Type](#add-new-scale-type)auto        - [Add a new folder to the Types directory](#add-a-new-folder-to-the-types-directory)auto            - [Populate the folder with classes](#populate-the-folder-with-classes)auto        - [Add a new folder to the Converters directory](#add-a-new-folder-to-the-converters-directory)auto        - [Add classes for the types of conversions](#add-classes-for-the-types-of-conversions)auto        - [Add an additional conversion to the existing scales](#add-an-additional-conversion-to-the-existing-scales)auto        - [Add `From` Extension Methods](#add-from-extension-methods)auto        - [Add `To` Extension Methods](#add-to-extension-methods)auto            - [Add new folder](#add-new-folder)auto            - [Add the extension classes](#add-the-extension-classes)auto            - [Add the Temperature Scale to the generic `To` extensions](#add-the-temperature-scale-to-the-generic-to-extensions)auto        - [Add the `From` Extension Test Methods](#add-the-from-extension-test-methods)auto        - [Add the `To` Extension Test Methods](#add-the-to-extension-test-methods)auto        - [Add the Integration Tests](#add-the-integration-tests)auto        - [Update the ReadMe](#update-the-readme)auto        - [Update the Wiki](#update-the-wiki)auto    - [Benchmark Tests](#benchmark-tests)auto    - [Solution Structure](#solution-structure)auto        - [Solution](#solution)auto            - [Converter.Temperature](#convertertemperature)auto            - [Tests](#tests)auto                - [Benchmarks](#benchmarks)auto                - [Integration Tests](#integration-tests)auto                - [Unit Tests](#unit-tests)autoauto<!-- /TOC -->
 </details>
 
 ## Purpose
