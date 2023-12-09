@@ -1,7 +1,7 @@
 # Converter.Temperature
 
 * [Home](https://github.com/Daeer-Projects/Converter.Temperature/wiki)
-* Benchmarks
+* [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
   * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
   * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
 * Conversions
