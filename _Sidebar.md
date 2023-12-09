@@ -4,6 +4,7 @@
 > For details on why and how.
 
 [Benchmarks](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmarks)
+> [!NOTE]
 > For the results of the benchmarks contained in the repo.
 
 * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
@@ -21,6 +22,7 @@
 [Road Map](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Road-Map)
 
 [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
+> [!IMPORTANT]
 > The real information required to use the library/repo
 
 * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
