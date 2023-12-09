@@ -22,12 +22,13 @@
 
 [Road Map](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Road-Map)
 
-[Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
 > [!IMPORTANT]
+> [Guides](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Guides)
+>
 > The real information required to use the library/repo
-
-* [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
-* [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
-* [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
+>
+> * [Usage](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Usage)
+> * [How to add a new temperature scale](https://github.com/Daeer-Projects/Converter.Temperature/wiki/How-to-add-a-new-temperature-scale)
+> * [Exceptions](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Exceptions)
 
 ![Icon for the Converter.Temperature repo](Temp-icon.png)
