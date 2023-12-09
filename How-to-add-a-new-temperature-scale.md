@@ -1,3 +1,44 @@
+# Add a new scale
+
+<details open>
+<summary>The table of contents</summary>
+<!-- TOC -->
+## Table of Contents
+
+- [Add a new scale](#add-a-new-scale)
+  - [Table of Contents](#table-of-contents)
+  - [Purpose](#purpose)
+  - [Scales to Add](#scales-to-add)
+  - [Steps](#steps)
+    - [Equations](#equations)
+    - [Add New Scale Type](#add-new-scale-type)
+    - [Add a new folder to the Types directory](#add-a-new-folder-to-the-types-directory)
+      - [Populate the folder with classes](#populate-the-folder-with-classes)
+    - [Add a new folder to the Converters directory](#add-a-new-folder-to-the-converters-directory)
+    - [Add classes for the types of conversions](#add-classes-for-the-types-of-conversions)
+    - [Add an additional conversion to the existing scales](#add-an-additional-conversion-to-the-existing-scales)
+    - [Add `From` Extension Methods](#add-from-extension-methods)
+    - [Add `To` Extension Methods](#add-to-extension-methods)
+      - [Add new folder](#add-new-folder)
+      - [Add the extension classes](#add-the-extension-classes)
+      - [Add the Temperature Scale to the generic `To` extensions](#add-the-temperature-scale-to-the-generic-to-extensions)
+    - [Add the `From` Extension Test Methods](#add-the-from-extension-test-methods)
+    - [Add the `To` Extension Test Methods](#add-the-to-extension-test-methods)
+    - [Add the Integration Tests](#add-the-integration-tests)
+    - [Update the ReadMe](#update-the-readme)
+    - [Update the Wiki](#update-the-wiki)
+  - [Benchmark Tests](#benchmark-tests)
+  - [Solution Structure](#solution-structure)
+    - [Solution](#solution)
+      - [Converter.Temperature](#convertertemperature)
+      - [Tests](#tests)
+        - [Benchmarks](#benchmarks)
+        - [Integration Tests](#integration-tests)
+        - [Unit Tests](#unit-tests)
+
+<!-- /TOC -->
+</details>
+
 ## Purpose
 
 The purpose of this document is to make it easier to add a new scale to the library.  The library has several different scales, each with a conversion to the other.  However, when I added the Rankine feature I struggled with figuring out what was required.
