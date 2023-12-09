@@ -30,5 +30,3 @@
 >
 > * [Comparison](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Comparison)
 > * [Results](https://github.com/Daeer-Projects/Converter.Temperature/wiki/Benchmark-Results)
-
-![Icon for the Converter.Temperature repo](Temp-icon.png)
