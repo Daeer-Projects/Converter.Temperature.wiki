@@ -70,6 +70,8 @@ To that end, I am writing this so it will be easier for me the next time as I st
 
 Take note of the style of the code I have written.
 
+The following sections explain the step in more detail.  They are not perfect yet, but they will give you a good idea.
+
 <details>
 <summary>Equations</summary>
 
