@@ -1,18 +1,18 @@
-3.1.# -
+3.1.39 -
 
 -> Issue 76: Add support for dotnet 8.
 
 -> Issue 73: Two test folders in the solution.  
 &nbsp;&nbsp;&nbsp;&nbsp; (Non-functional change)
 
--> Issue 66: Add base test classes to aid in adding new temperature scales easier.
+-> Issue 66: Add base test classes to aid in adding new temperature scales more easily.
 
 -> Issue 60: Split up the `To()` extension classes.  
 &nbsp;&nbsp;&nbsp;&nbsp; _**The `using` statements will need updating when updating to this version of the library.**_  
 &nbsp;&nbsp;&nbsp;&nbsp; _**Will require the temperature type adding.**_  
 &nbsp;&nbsp;&nbsp;&nbsp; _**E.g.: for Celsius, it would need to be like this: `using Extensions.To.Celsius;` rather than `using Extensions.To;`.**_  
 
--> Issue 63: Add solution based code style settings.
+-> Issue 63: Add solution-based code style settings.
 
 -> Issue 56: Update ReadMe and contribution guide.
 
