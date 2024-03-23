@@ -1,7 +1,5 @@
 3.1.# -
 
--> Issue 15: Add Rømer temperature type.
-
 -> Issue 76: Add support for dotnet 8.
 
 -> Issue 73: Two test folders in the solution.  
