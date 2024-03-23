@@ -1,5 +1,7 @@
 3.1.39 -
 
+I've left it too long to release this version of the library. No new features were added, only changes to do with building and making it easier to add new temperature types.
+
 -> Issue 76: Add support for dotnet 8.
 
 -> Issue 73: Two test folders in the solution.  
