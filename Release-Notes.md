@@ -1,3 +1,7 @@
+3.2.## - 
+
+-> Issue 81: Change `public` methods in `internal` classes to `internal`.
+
 3.1.39 -
 
 I've left it too long to release this version of the library. No new features were added, only changes to do with building and making it easier to add new temperature types.
