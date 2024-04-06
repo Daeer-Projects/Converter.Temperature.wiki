@@ -107,6 +107,13 @@ For each of the different temperature types, you can convert to something else.
     var convertedTemp = tempToConvert.FromCelsius().ToRankine();
 ```
 
+* To Rømer.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.FromCelsius().ToRømer();
+```
+
 #### From Fahrenheit
 
 * To Celsius.
@@ -142,6 +149,13 @@ For each of the different temperature types, you can convert to something else.
 ``` csharp
     var tempToConvert = 34; // an int.
     var convertedTemp = tempToConvert.FromFahrenheit().ToRankine();
+```
+
+* To Rømer.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.FromCelsius().ToRømer();
 ```
 
 #### From Kelvin
@@ -181,6 +195,13 @@ For each of the different temperature types, you can convert to something else.
     var convertedTemp = tempToConvert.FromKelvin().ToRankine();
 ```
 
+* To Rømer.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.FromCelsius().ToRømer();
+```
+
 #### From Gas
 
 * To Celsius.
@@ -218,9 +239,16 @@ For each of the different temperature types, you can convert to something else.
     var convertedTemp = tempToConvert.FromGas().ToRankine();
 ```
 
+* To Rømer.
+
+``` csharp
+    var tempToConvert = 34; // an int.
+    var convertedTemp = tempToConvert.FromCelsius().ToRømer();
+```
+
 ### float extensions
 
-As the types all look very similar, I will only show one conversion. I'm picking on the FromCelsius ToFahrenheit method.
+The types all look very similar, so I will only show one conversion. I'm picking on the FromCelsius ToFahrenheit method.
 
 ``` csharp
     var tempToConvert = 34.5f; // a float.
