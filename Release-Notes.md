@@ -1,4 +1,6 @@
-3.2.## - 
+3.2.# -
+
+-> Issue 15: Add Rømer temperature scale. 
 
 -> Issue 81: Change `public` methods in `internal` classes to `internal`.
 
