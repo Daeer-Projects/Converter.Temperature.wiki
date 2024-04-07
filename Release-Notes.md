@@ -4,6 +4,11 @@
 
 -> Issue 81: Change `public` methods in `internal` classes to `internal`.
 
+-> Issue 60: Split up the `To()` extension classes - missed the `string` `To()` methods.  
+&nbsp;&nbsp;&nbsp;&nbsp; _**The `using` statements will need updating when updating to this version of the library.**_  
+&nbsp;&nbsp;&nbsp;&nbsp; _**Will require the temperature type adding.**_  
+&nbsp;&nbsp;&nbsp;&nbsp; _**E.g.: for Celsius, it would need to be like this: `using Extensions.To.Celsius;` rather than `using Extensions.To;`.**_  
+
 3.1.39 -
 
 I've left it too long to release this version of the library. No new features were added, only changes to do with building and making it easier to add new temperature types.
