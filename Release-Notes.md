@@ -1,3 +1,11 @@
+3.2.55 - 
+
+-> Issue 88: Update to dotnet 9
+* dotsettings change
+* Target framework to dotnet nine and remove support for dotnet six and seven.
+* Update NuGet packages.
+* Updated the build script.
+
 3.2.50 -
 
 -> Issue 15: Add Rømer temperature scale. 
