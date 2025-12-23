@@ -1,3 +1,10 @@
+3.2.## -
+
+-> Issue 91: Update to dotnet 10
+* Target framework to dotnet 10.
+* Update NuGet packages.
+* Convert solution to `.snlx` file type.
+
 3.2.55 - 
 
 -> Issue 88: Update to dotnet 9
