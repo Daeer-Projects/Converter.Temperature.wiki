@@ -1,4 +1,15 @@
-3.2.## -
+3.3.## -
+
+-> Issue 90: Fix calculations in the wiki.
+There are some conflicting information about the calculations on the internet. I've picked one and that is what the library is using.
+
+If the user thinks that the temperature returned is incorrect, they can verify the calculation used in the wiki and check the result manually, or from another source. If they feel there is a mistake, they can raise an issue.
+
+-> Issue 54: Add Réaumur temperature scale.
+
+-> Issue 53: Add Delisle temperature scale.
+
+-> Issue 52: Add Newton temperature scale.
 
 -> Issue 91: Update to dotnet 10
 * Target framework to dotnet 10.
@@ -18,11 +29,6 @@
 -> Issue 15: Add Rømer temperature scale. 
 
 -> Issue 81: Change `public` methods in `internal` classes to `internal`.
-
--> Issue 60: Split up the `To()` extension classes - missed the `string` `To()` methods.  
-&nbsp;&nbsp;&nbsp;&nbsp; _**The `using` statements will need updating when updating to this version of the library.**_  
-&nbsp;&nbsp;&nbsp;&nbsp; _**Will require the temperature type adding.**_  
-&nbsp;&nbsp;&nbsp;&nbsp; _**E.g.: for Celsius, it would need to be like this: `using Extensions.To.Celsius;` rather than `using Extensions.To;`.**_  
 
 3.1.39 -
 
