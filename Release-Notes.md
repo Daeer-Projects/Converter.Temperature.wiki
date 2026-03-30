@@ -1,5 +1,11 @@
 3.3.## -
 
+-> Issue 93: Split the integration tests up into different classes.
+* Removed the regions in the test classes by moving those sections out into their own test classes.
+* Added lots of 'ToDo's during the process.
+
+-> Issue 96: Add missing tests.
+
 -> Issue 90: Fix calculations in the wiki.
 There are some conflicting information about the calculations on the internet. I've picked one and that is what the library is using.
 
