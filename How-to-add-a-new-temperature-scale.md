@@ -43,10 +43,9 @@ To that end, I am writing this so it will be easier for me the next time as I st
 
 ## Scales to Add
 
-- Rømer - in progress
-- Newton
-- Delisle
-- Réaumur
+- Newton - in progress
+- Delisle - in progress
+- Réaumur - in progress
 
 ## Steps
 
