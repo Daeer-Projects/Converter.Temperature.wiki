@@ -1,5 +1,9 @@
 3.3.56 -
 
+-> Issue 94: Improve the min and max conversion checks.
+* Improved how we check if the input value, with the calculation applied will be larger or smaller than the type can provide.
+* Updated and added tests for these boundaries.
+
 -> Issue 93: Split the integration tests up into different classes.
 * Removed the regions in the test classes by moving those sections out into their own test classes.
 * Added lots of 'ToDo's during the process.
